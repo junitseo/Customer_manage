@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev -p 3039",
+    "dev": "node init && next dev -p 3039",
     "postbuild": "next-sitemap",
     "play": "next dev -p 3001",
-    "build": "next build",
-    "start": "next start -p 7089",
+    "build": "node init && next build",
+    "start": "node init && next start -p 7089",
     "lint": "next lint",
     "debug": "'--inspect' next dev",
     "prod": "next export"
